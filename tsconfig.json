@@ -1,0 +1,35 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "module": "es2020",
+    "target": "esnext",
+    "types": ["node"], // Added node types
+    "moduleResolution": "bundler",
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "paths": {
+      "@app/*": ["./app/*"],
+      "@config/*": ["./infrastructure/config/*"],
+      "@logger/*": ["./infrastructure/logger/*"],
+      "@db/*": ["./infrastructure/db/*"],
+      "@routes/*": ["./infrastructure/routes/*"]
+    },
+    "rootDir": "./src",
+    "outDir": "dist"
+  }
+}
